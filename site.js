@@ -325,11 +325,12 @@ const serviceMapElement = document.querySelector('#service-location-map');
 
 if (serviceMapElement && window.L) {
   const officeCoordinates = [14.5985383, 120.959999];
-  const serviceMap = L.map(serviceMapElement, { scrollWheelZoom: false }).setView(officeCoordinates, 16);
+  const serviceMap = L.map(serviceMapElement, { scrollWheelZoom: false }).setView(officeCoordinates, 15);
 
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 19,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+    subdomains: 'abcd',
+    maxZoom: 20,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
   }).addTo(serviceMap);
 
   L.marker(officeCoordinates)
