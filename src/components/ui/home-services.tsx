@@ -2,8 +2,10 @@ import { useRef, useState, type ReactNode } from 'react';
 import { motion, useReducedMotion, type Variants } from 'motion/react';
 import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import ReadingMorphCard from '@/components/ui/reading-morph-card';
 import heroImage from '../../../assets/hero.jpg';
 import industrialPortImage from '../../../assets/industrial-port-container-yard.jpg';
+import consultancyImage from '../../../assets/rubber.jpg';
 
 const FADE_UP_VARIANTS: Variants = {
   hidden: { opacity: 0, y: 10 },
@@ -57,7 +59,7 @@ const SERVICE_FEATURES: Feature[] = [
   {
     id: 'consultancy-and-support',
     title: 'Consultancy and Related Support Services',
-    imageUrl: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=80',
+    imageUrl: consultancyImage,
     imageAlt: 'Trade documents being reviewed at a desk',
     href: 'services.html',
     items: [
@@ -112,7 +114,7 @@ function HomeServices({
           </motion.h2>
           <motion.p variants={fadeUpVariants}>{subtitle}</motion.p>
           <motion.div className="home-services__cta" variants={fadeUpVariants}>
-            <Button asChild className="home-services__button">
+            <Button asChild className="home-services__button quote-button">
               <a href={ctaHref}>{ctaLabel}</a>
             </Button>
           </motion.div>
@@ -120,13 +122,32 @@ function HomeServices({
 
         <motion.div className="home-services__grid" variants={containerVariants}>
           {features.map((feature) => (
-            <motion.a
+            <motion.div key={feature.id} variants={fadeUpVariants} className="home-services__morph-card">
+              <ReadingMorphCard
+                title={feature.title}
+                author=""
+                synopsis={feature.items.join(' • ')}
+                resumeLabel="View Details"
+                onResume={() => openFeature(feature)}
+                scenes={[{ src: feature.imageUrl, alt: feature.imageAlt }]}
+                stats={[
+                  { value: 'Expert', label: 'Support' },
+                  { value: 'Fast', label: 'Response' },
+                  { value: 'PH', label: 'Coverage' },
+                ]}
+                width="100%"
+                height="500px"
+              />
+            </motion.div>
+          ))}
+        </motion.div>
+
+        <div className="home-services__mobile-grid">
+          {features.map((feature) => (
+            <a
               key={feature.id}
               href={feature.href}
               aria-label={`View ${feature.title} details`}
-              variants={fadeUpVariants}
-              whileHover={{ scale: 1.03 }}
-              transition={{ type: 'spring', stiffness: 300 }}
               className="home-services__card"
               onClick={(event) => {
                 event.preventDefault();
@@ -144,12 +165,12 @@ function HomeServices({
                   </span>
                 </span>
               </span>
-            </motion.a>
+            </a>
           ))}
-        </motion.div>
+        </div>
 
         <motion.div className="home-services__more" variants={fadeUpVariants}>
-          <Button asChild variant="outline" className="home-services__more-button">
+          <Button asChild className="home-services__more-button quote-button">
             <a href="services.html">Explore More Services</a>
           </Button>
         </motion.div>
@@ -180,8 +201,8 @@ function HomeServices({
               <li key={item}>{item}</li>
             ))}
           </ul>
-          <a className="button button--light" href="contact.html">
-            Request a Quote
+          <a className="button button--light quote-button" href="contact.html">
+            Request a quote
           </a>
         </div>
       </dialog>
@@ -194,7 +215,7 @@ export default function HomeServicesSection() {
     <HomeServices
       title="Services that keep trade moving."
       subtitle="From customs clearance and freight forwarding to tariff consultancy and related support services."
-      ctaLabel="Request a Quote"
+      ctaLabel="Request a quote"
       ctaHref="contact.html"
       features={SERVICE_FEATURES}
     />

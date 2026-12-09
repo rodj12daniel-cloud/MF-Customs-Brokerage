@@ -8,26 +8,6 @@
   text-align: center;
 }
 
-.page--team .team-showcase__eyebrow {
-  display: flex;
-  width: fit-content;
-  align-items: center;
-  gap: 9px;
-  margin: 0 auto 24px;
-  padding: 6px 14px;
-  border: 1px solid rgba(198, 54, 54, .38);
-  border-radius: 999px;
-  background: linear-gradient(120deg, rgba(198, 54, 54, .2), rgba(255, 255, 255, .035));
-  color: #f4f1eb;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: .02em;
-}
-
-.page--team .team-showcase__eyebrow span:last-child {
-  color: #f1a2a2;
-}
-
 .page--team .team-showcase__intro h1 {
   max-width: 800px;
   margin: 0 auto;
@@ -60,15 +40,6 @@
   padding-top: 20px;
 }
 
-html[data-theme="light"] .page--team .team-showcase__eyebrow {
-  background: linear-gradient(120deg, rgba(198, 54, 54, .11), rgba(255, 255, 255, .9));
-  color: #343135;
-}
-
-html[data-theme="light"] .page--team .team-showcase__eyebrow span:last-child {
-  color: #9e1f24;
-}
-
 html[data-theme="light"] .page--team .team-showcase__intro h1 span {
   background-image: linear-gradient(100deg, #b92730 0%, #9e1f24 100%);
 }
@@ -82,11 +53,6 @@ html[data-theme="light"] .page--team .team-showcase__intro h1 span {
 @media (max-width: 600px) {
   .page--team .team-showcase {
     padding: 112px 18px 28px;
-  }
-
-  .page--team .team-showcase__eyebrow {
-    margin-bottom: 19px;
-    font-size: 11px;
   }
 
   .page--team .team-showcase__intro h1 {

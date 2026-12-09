@@ -189,7 +189,7 @@
       .js .reveal { opacity: 1; transform: none; }
     }
   </style>
-  <link rel="stylesheet" href="site.css?v=92">
+  <link rel="stylesheet" href="site.css?v=94">
   <link rel="stylesheet" href="chatbot.css?v=4">
   <script>try { const key = 'mf-site-preloader-seen'; const isHome = location.pathname === '/' || location.pathname.endsWith('/index.html'); if (isHome && sessionStorage.getItem(key) !== 'true') document.documentElement.classList.add('page-transition-pending'); sessionStorage.setItem(key, 'true'); sessionStorage.removeItem('mf-page-transition'); const navKey = 'mf-internal-transition'; const started = Number(sessionStorage.getItem(navKey)); if (started && Date.now() - started < 2320) { document.documentElement.classList.add('page-transition-internal-pending'); document.documentElement.dataset.internalTransitionStarted = String(started); } sessionStorage.removeItem(navKey); } catch {}</script>
 </head>
@@ -211,7 +211,7 @@
       </nav>
     </div>
     <div class="header__action">
-      <a class="button button--light" href="contact.html">Request a Quote</a>
+      <a class="button button--light quote-button" href="contact.html">Request a quote</a>
     </div>
     <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false"><span aria-hidden="true"></span></button>
   </header>
@@ -297,7 +297,7 @@
                 <textarea id="home-contact-message" name="message" rows="5" required></textarea>
               </div>
             </div>
-            <button class="contact-form__submit home-hero__button home-hero__button--secondary" type="submit">Send message</button>
+            <button class="contact-form__submit home-hero__button quote-button" type="submit">Send message</button>
             <p class="contact-form__status" data-contact-status role="status" aria-live="polite" hidden></p>
           </form>
         </div>

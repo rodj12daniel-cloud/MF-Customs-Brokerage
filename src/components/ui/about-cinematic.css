@@ -258,7 +258,7 @@ html[data-theme="light"] .about-cinematic__headline-second {
     height: auto !important;
     min-height: 0 !important;
     overflow: visible;
-    padding: 28px 18px;
+    padding: 28px 18px 0;
     background: #111214;
   }
 

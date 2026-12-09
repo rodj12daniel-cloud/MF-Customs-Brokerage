@@ -11,8 +11,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="site.css?v=91">
-  <link rel="stylesheet" href="contact-page.css?v=1">
+  <link rel="stylesheet" href="site.css?v=94">
+  <link rel="stylesheet" href="contact-page.css?v=2">
   <link rel="stylesheet" href="chatbot.css?v=4">
   <script>try { const key = 'mf-site-preloader-seen'; const isHome = location.pathname === '/' || location.pathname.endsWith('/index.html'); if (isHome && sessionStorage.getItem(key) !== 'true') document.documentElement.classList.add('page-transition-pending'); sessionStorage.setItem(key, 'true'); sessionStorage.removeItem('mf-page-transition'); const navKey = 'mf-internal-transition'; const started = Number(sessionStorage.getItem(navKey)); if (started && Date.now() - started < 2320) { document.documentElement.classList.add('page-transition-internal-pending'); document.documentElement.dataset.internalTransitionStarted = String(started); } sessionStorage.removeItem(navKey); } catch {}</script>
   <script>document.documentElement.classList.add('js');</script>
@@ -24,13 +24,12 @@
     <a class="brand" href="index.html#home" aria-label="MF Customs Brokerage home"><img class="brand__logo" src="assets/mflogo-display.png" alt=""><span class="brand__name"><span>MF CUSTOMS</span><span>BROKERAGE</span></span></a>
     <div class="nav-dock" id="primary-navigation"><nav class="nav" aria-label="Main navigation">
       <a href="index.html#home">Home</a><a href="index.html#about-story">About</a><a href="services.html">Services</a><a href="team.html">Our Team</a><a href="contact.html" aria-current="page">Contact</a>
-    </nav></div><div class="header__action"><a class="button button--light" href="contact.html" aria-current="page">Request a Quote</a></div>
+    </nav></div><div class="header__action"><a class="button button--light quote-button" href="contact.html" aria-current="page">Request a quote</a></div>
     <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false"><span aria-hidden="true"></span></button>
   </header>
   <main class="page-main" id="main">
     <section class="page-banner page-banner--contact contact-showcase" aria-labelledby="contact-title">
       <div class="contact-showcase__intro reveal">
-        <p class="contact-showcase__eyebrow"><span>MF Customs Brokerage</span><span aria-hidden="true">/</span><span>Contact</span></p>
         <h1 id="contact-title">Let's talk about your <span>next shipment.</span></h1>
         <p class="contact-showcase__copy">Start a conversation about your customs brokerage, logistics or tariff requirements.</p>
       </div>
@@ -70,7 +69,7 @@
               <textarea id="contact-message" name="message" rows="5" required></textarea>
             </div>
           </div>
-          <button class="contact-form__submit home-hero__button home-hero__button--secondary" type="submit">Send message</button>
+          <button class="contact-form__submit home-hero__button quote-button" type="submit">Send message</button>
           <p class="contact-form__status" data-contact-status role="status" aria-live="polite" hidden></p>
         </form>
         <figure class="contact-request__image" aria-label="Customs and freight operations">

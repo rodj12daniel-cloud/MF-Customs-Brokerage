@@ -1,7 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { ArrowUpRight } from 'lucide-react';
 import { VoxelVideoStreakCard } from './voxel-video-streak-card';
 import truckImage from '../../../assets/mf truck.png';
 import rubberImage from '../../../assets/rubber.jpg';
@@ -277,10 +276,9 @@ export default function AboutCinematic() {
             <div className="about-cinematic__left">
               <div className="about-cinematic__story">
                 <p className="about-cinematic__eyebrow">About</p>
-                <p>MF Customs Brokerage is a duly registered company with the Department of Trade and Industry (DTI) and accredited by the Bureau of Customs (BOC). Founded by two young professionals who share a common vision and passion for the customs brokerage industry, the company is committed to delivering reliable, efficient, and professional trade solutions.</p>
-                <p>We provide comprehensive services in customs brokerage, tariff consultancy, freight forwarding, warehousing, logistics, and trade consultancy. Through innovative approaches, modern solutions, and the expertise of our knowledgeable and experienced team, we strive to simplify trade processes and meet the diverse needs of our clients.</p>
-                <p>As a trusted intermediary, we represent and assist clients in navigating domestic and international trade requirements, coordinating with the Bureau of Customs and other relevant government agencies to facilitate smooth and compliant transactions.</p>
-                <a href="contact.html">Talk to our team <ArrowUpRight aria-hidden="true" size={16} strokeWidth={2} /></a>
+                <p>MF Customs Brokerage is registered with the Department of Trade and Industry and accredited by the Bureau of Customs. We provide reliable support to help businesses move goods through customs.</p>
+                <p>Our services include customs clearance, freight forwarding, tariff consultancy, warehousing, and logistics. We guide clients through trade requirements and coordinate with government agencies to support compliant shipments.</p>
+                <a className="quote-button" href="contact.html">Request a quote</a>
               </div>
             </div>
 
@@ -289,8 +287,8 @@ export default function AboutCinematic() {
                 className="about-cinematic__voxel"
                 headingPrimary="Your trade, moving"
                 headingHighlight="with confidence."
-                subtitle="Customs clearance, freight forwarding, and consultancy coordinated around your shipment."
-                videoBadgeText="Freight in motion"
+                subtitle=""
+                videoBadgeText=""
                 images={aboutCardImages}
                 showStats={false}
               />

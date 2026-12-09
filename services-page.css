@@ -8,24 +8,8 @@
   text-align: center;
 }
 
-.page--services .services-showcase__eyebrow {
-  display: flex;
-  width: fit-content;
-  align-items: center;
-  gap: 9px;
-  margin: 0 auto 24px;
-  padding: 6px 14px;
-  border: 1px solid rgba(198, 54, 54, .38);
-  border-radius: 999px;
-  background: linear-gradient(120deg, rgba(198, 54, 54, .2), rgba(255, 255, 255, .035));
-  color: #f4f1eb;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: .02em;
-}
-
-.page--services .services-showcase__eyebrow span:last-child {
-  color: #f1a2a2;
+.services-page-morph-root {
+  display: none;
 }
 
 .page--services .services-showcase__intro h1 {
@@ -54,15 +38,6 @@
   font-size: clamp(15px, 1.6vw, 18px);
   line-height: 1.75;
   text-wrap: balance;
-}
-
-html[data-theme="light"] .page--services .services-showcase__eyebrow {
-  background: linear-gradient(120deg, rgba(198, 54, 54, .11), rgba(255, 255, 255, .9));
-  color: #343135;
-}
-
-html[data-theme="light"] .page--services .services-showcase__eyebrow span:last-child {
-  color: #9e1f24;
 }
 
 html[data-theme="light"] .page--services .services-showcase__intro h1 span {
@@ -171,11 +146,6 @@ html[data-theme="light"] .page--services .services-showcase__intro h1 span {
     padding: 112px 18px 56px;
   }
 
-  .page--services .services-showcase__eyebrow {
-    margin-bottom: 19px;
-    font-size: 11px;
-  }
-
   .page--services .services-showcase__intro h1 {
     font-size: clamp(36px, 10vw, 52px);
   }
@@ -208,6 +178,31 @@ html[data-theme="light"] .page--services .services-showcase__intro h1 span {
   .page--services .service-gallery--services .service-gallery__label strong {
     font-size: 11px;
     line-height: 1.2;
+  }
+}
+
+@media (min-width: 768px) {
+  .services-page-morph-root {
+    display: block;
+    padding-top: 48px;
+  }
+
+  .page--services .service-gallery--services .service-gallery__rail {
+    display: none;
+  }
+
+  .services-page-morph-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .services-page-morph-card {
+    min-width: 0;
+  }
+
+  .services-page-morph-card .rmc-card {
+    height: 480px !important;
   }
 }
 

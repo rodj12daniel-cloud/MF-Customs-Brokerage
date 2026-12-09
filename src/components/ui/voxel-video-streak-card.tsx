@@ -81,9 +81,11 @@ export function VoxelVideoStreakCard({
           </h2>
         )}
 
-        <p className="mt-4 text-xs sm:text-sm md:text-base text-muted-foreground max-w-xl mx-auto leading-relaxed">
-          {subtitle}
-        </p>
+        {subtitle && (
+          <p className="mt-4 text-xs sm:text-sm md:text-base text-muted-foreground max-w-xl mx-auto leading-relaxed">
+            {subtitle}
+          </p>
+        )}
 
         {showStats && <div className="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-5">
           <div className="flex items-center gap-3.5 rounded-2xl border border-border/80 bg-card/90 px-5 py-3 shadow-md shadow-amber-500/5 backdrop-blur-sm transition-all hover:-translate-y-1 hover:shadow-lg cursor-default">
@@ -129,7 +131,7 @@ export function VoxelVideoStreakCard({
             <div
               className="about-image-carousel relative size-full overflow-hidden rounded-[22px] bg-black"
               role="img"
-              aria-label="Cargo, rubber, and steel freight images"
+              aria-label="Truck, rubber, and steel freight images"
             >
               {images.map((image, index) => (
                 <img
@@ -144,10 +146,12 @@ export function VoxelVideoStreakCard({
 
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/20" />
 
-              <div className="pointer-events-none absolute top-3.5 left-3.5 flex items-center gap-1.5 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[11px] font-black text-white uppercase tracking-wider backdrop-blur-md">
-                <span className="size-2 rounded-full bg-emerald-400 animate-pulse" />
-                <span>{videoBadgeText}</span>
-              </div>
+              {videoBadgeText && (
+                <div className="pointer-events-none absolute top-3.5 left-3.5 flex items-center gap-1.5 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[11px] font-black text-white uppercase tracking-wider backdrop-blur-md">
+                  <span className="size-2 rounded-full bg-emerald-400 animate-pulse" />
+                  <span>{videoBadgeText}</span>
+                </div>
+              )}
 
             </div>
           </div>
